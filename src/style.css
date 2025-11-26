@@ -473,3 +473,193 @@ img {
 .btn-primary::before {
   background-color: var(--color-accent-hover);
 }
+
+/* --- Reviews Section --- */
+.reviews-section {
+  padding: var(--spacing-lg) 0;
+  background-color: var(--color-bg-secondary);
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: var(--spacing-md);
+}
+
+.review-card {
+  background-color: var(--color-bg-white);
+  padding: 2.5rem;
+  border-radius: 4px;
+  /* Slightly rounded for softness */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.review-header {
+  margin-bottom: 1.5rem;
+}
+
+.review-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.review-badge {
+  background-color: var(--color-bg-secondary);
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.review-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+  font-family: var(--font-serif);
+}
+
+.review-content {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.review-stars {
+  color: var(--color-accent);
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+}
+
+.reviews-footer {
+  text-align: center;
+  margin-top: var(--spacing-md);
+}
+
+.reviews-footer p {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+/* --- CEO Message Section --- */
+.ceo-section {
+  padding: var(--spacing-xl) 0;
+  background-color: var(--color-bg-white);
+  overflow: hidden;
+  /* For animations */
+}
+
+.ceo-content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.ceo-image-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  /* Fixed height for consistency */
+  background-color: #f0f0f0;
+  /* Fallback */
+  overflow: hidden;
+}
+
+.ceo-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e0e0e0;
+  color: #999;
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+}
+
+.ceo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.ceo-image-container:hover .ceo-image {
+  transform: scale(1.03);
+}
+
+.ceo-text-content {
+  padding-left: var(--spacing-sm);
+}
+
+.ceo-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: var(--color-text-primary);
+}
+
+.ceo-description {
+  font-size: 1rem;
+  line-height: 2;
+  color: var(--color-text-secondary);
+  margin-bottom: 3rem;
+  text-align: justify;
+}
+
+.ceo-signature {
+  text-align: right;
+  font-family: var(--font-serif);
+}
+
+.ceo-position {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.ceo-name {
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+/* Mobile Adjustments for New Sections */
+@media (max-width: 900px) {
+  .ceo-content-wrapper {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .ceo-text-content {
+    padding-left: 0;
+  }
+
+  .ceo-image-container {
+    height: 400px;
+  }
+
+  .ceo-heading {
+    font-size: 1.5rem;
+  }
+}

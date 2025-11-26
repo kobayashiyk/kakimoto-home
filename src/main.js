@@ -8,6 +8,8 @@ import { Company } from './components/Company.js'
 import { Contact } from './components/Contact.js'
 import { Footer } from './components/Footer.js'
 import { Loader } from './components/Loader.js'
+import { Reviews } from './components/Reviews.js'
+import { CeoMessage } from './components/CeoMessage.js'
 
 document.querySelector('#app').innerHTML = `
   ${Loader()}
@@ -17,6 +19,8 @@ document.querySelector('#app').innerHTML = `
     ${About()}
     ${Services()}
     ${Gallery()}
+    ${Reviews()}
+    ${CeoMessage()}
     ${Company()}
     ${Contact()}
   </main>
